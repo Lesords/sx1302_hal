@@ -12,9 +12,9 @@
 # GPIO mapping has to be adapted with HW
 #
 
-SX1302_RESET_PIN=632     # SX1302 reset
-SX1302_POWER_EN_PIN=633  # SX1302 power enable
-SX1261_RESET_PIN=634     # SX1261 reset (LBT / Spectral Scan)
+SX1302_RESET_PIN=631     # SX1302 reset
+SX1302_POWER_EN_PIN=632  # SX1302 power enable
+SX1261_RESET_PIN=633     # SX1261 reset (LBT / Spectral Scan)
 # AD5338R_RESET_PIN=13    # AD5338R reset (full-duplex CN490 reference design)
 
 WAIT_GPIO() {
